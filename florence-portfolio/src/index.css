@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Inter:wght@300;400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{ --pink:#ff1493; }
+
+.bg-grid-pink{
+  background-image:
+    linear-gradient(rgba(255,20,147,0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,20,147,0.12) 1px, transparent 1px);
+  background-size: 40px 40px;
+  animation: moveGrid 20s linear infinite;
+}
+@keyframes moveGrid {
+  from { background-position: 0 0, 0 0; }
+  to   { background-position: 400px 400px, -400px -400px; }
+}
+.blinker{ animation: blink 1s step-start infinite; }
+@keyframes blink{ 50%{opacity:0} }
